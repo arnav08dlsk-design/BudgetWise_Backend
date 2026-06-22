@@ -17,7 +17,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://budget-wise-frontend-phi.vercel.app"
+      "https://budget-wise-frontend-o2yf.vercel.app"
     ]
   })
 );
